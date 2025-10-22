@@ -1,4 +1,4 @@
-module github.com/bitity/rps
+module github.com/bitcx/rps
 
 go 1.25.1
 

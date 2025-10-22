@@ -2,7 +2,7 @@ package pkg
 
 import (
 	"context"
-	"github.com/bitity/rps/portal"
+	"github.com/bitcx/rps/portal"
 	"log"
 )
 

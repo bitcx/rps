@@ -4,7 +4,7 @@ import (
 	"context"
 	"encoding/json"
 	"fmt"
-	"github.com/bitity/rps/portal"
+	"github.com/bitcx/rps/portal"
 	"log"
 	"time"
 
